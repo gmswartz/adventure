@@ -1,15 +1,15 @@
 Grace Swartz
+CPSC-230
+Fall 2022
 
-2414391
+Source Files:
+- adventure.py
 
-source files:
--adventure.py
-
-how to run program/s:
+Run Command:
 python3 adventure.py
 
-sources:
--the provided outline on canvas
+Sources:
+- the provided outline on canvas
 
-collaborators:
+Collaborators:
 N/A
